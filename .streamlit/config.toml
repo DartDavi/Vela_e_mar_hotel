@@ -1,0 +1,16 @@
+# Tema Vela e Mar: azul-marinho e dourado (arquivo de configuração do Streamlit)
+[theme]
+base = "dark"
+primaryColor = "#C9962B"
+backgroundColor = "#0B1E36"
+secondaryBackgroundColor = "#14304F"
+textColor = "#F3EFE6"
+borderColor = "#24446A"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#050F1C"
+textColor = "#F3EFE6"
+primaryColor = "#C9962B"
+secondaryBackgroundColor = "#0D1F35"
+borderColor = "#C9962B"
